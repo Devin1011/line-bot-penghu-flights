@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Flask",
+      "type": "python",
+      "request": "launch",
+      "module": "flask",
+      "env": {
+        "FLASK_APP": "app.py",
+        "FLASK_DEBUG": "1",
+        "CHANNEL_ACCESS_TOKEN": "kL2TSQ2szojHGLu6UP4DPHYypBduymLzWyNslnsw9/b1qjCadsZ6zySgg5oQjNjuReUbpEK5RXOHkjRpgSrbBqQEvTTcpTp06N1IVXmUndy9ezZ6DK8Ej1z6j+98l2QTpfOkNelgWo3VuVe+pyTE7QdB04t89/1O/w1cDnyilFU=",
+        "CHANNEL_SECRET": "0f6253968feb5a97072da238ed67b087"
+      },
+      "args": ["run", "--no-debugger", "--port=5001"],
+      "jinja": true
+    }
+  ]
+}
